@@ -1,0 +1,30 @@
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.dll
+
+# Build directories
+build/
+Debug/
+Release/
+*.app
+
+# Project files
+*.vcxproj
+*.sln
+.vs/
+x64/
+x86/
+
+# ALU calculator specific
+alu_calculator
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+*.swp
+*.swo
+*~
